@@ -1,0 +1,20 @@
+﻿AttendanceManagement
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT102\BendoySolutionIPT102\AttendanceManagement\obj\Debug\net9.0-windows\
+AttendanceManagement
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\IPT102\BendoySolutionIPT102\AttendanceManagement\App.xaml
+3-286562187
+
+13414041952
+2301294203941
+Views\AddAttendanceView.xaml;Views\HomeView.xaml;Views\MainWindow.xaml;
+
+True
+

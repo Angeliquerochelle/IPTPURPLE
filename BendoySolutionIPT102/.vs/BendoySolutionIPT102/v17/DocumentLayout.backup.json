@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B83DF2F0-43C0-4DED-8B80-9FB7287DB8AF}|Framework\\Framework.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B83DF2F0-43C0-4DED-8B80-9FB7287DB8AF}|Framework\\Framework.csproj|solutionrelative:framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\views\\addattendanceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\views\\addattendanceview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|c:\\users\\angelique rochelle\\desktop\\third\\ipt102\\bendoysolutionipt102\\attendancemanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14794259-67AA-4236-A57A-032D817FCFB7}|AttendanceManagement\\AttendanceManagement.csproj|solutionrelative:attendancemanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "AttendanceManagement\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "AttendanceManagement\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-28T17:37:08.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "AttendanceManagement\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T05:27:01.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "AttendanceManagement\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T05:27:04.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddAttendanceView.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\AddAttendanceView.xaml",
+              "RelativeDocumentMoniker": "AttendanceManagement\\Views\\AddAttendanceView.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\AddAttendanceView.xaml",
+              "RelativeToolTip": "AttendanceManagement\\Views\\AddAttendanceView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-28T17:36:30.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "AttendanceManagement\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "AttendanceManagement\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:26:15.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\Framework\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Framework\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\Framework\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Framework\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:26:44.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "AttendanceManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\appsettings.json",
+              "RelativeToolTip": "AttendanceManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T03:26:59.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\HomeView.xaml",
+              "RelativeDocumentMoniker": "AttendanceManagement\\Views\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\IPT102\\BendoySolutionIPT102\\AttendanceManagement\\Views\\HomeView.xaml",
+              "RelativeToolTip": "AttendanceManagement\\Views\\HomeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-28T17:37:00.49Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

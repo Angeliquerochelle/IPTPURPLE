@@ -1,0 +1,91 @@
+﻿<UserControl x:Class="AttendanceManagement.Views.AddAttendanceView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <UserControl.Resources>
+        <!-- Purple Button Style -->
+        <Style x:Key="PurpleButton" TargetType="Button">
+            <Setter Property="Height" Value="38"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+
+        <!-- TextBox Style matching HomeView -->
+        <Style x:Key="ModernTextBox" TargetType="TextBox">
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Margin" Value="0 8 0 15"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Padding" Value="8 0"/>
+            <Setter Property="BorderBrush" Value="#CE93D8"/>
+            <Setter Property="BorderThickness" Value="2"/>
+        </Style>
+
+        <!-- Label Style -->
+        <Style TargetType="TextBlock">
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#4A148C"/>
+            <Setter Property="Margin" Value="0 5 0 3"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Background="#F3E5F5" Margin="20">
+        <Border Background="White"
+                Width="450"
+                Padding="35"
+                CornerRadius="12"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                BorderBrush="#CE93D8"
+                BorderThickness="2"
+                Effect="{x:Null}">
+
+            <StackPanel>
+
+                <!-- Title -->
+                <TextBlock Text="Add New Attendance"
+                           FontSize="24"
+                           FontWeight="Bold"
+                           Foreground="#6A1B9A"
+                           Margin="0 0 0 25"
+                           HorizontalAlignment="Center"/>
+
+                <!-- First Name -->
+                <TextBlock Text="First Name"/>
+                <TextBox Style="{StaticResource ModernTextBox}"
+                         Text="{Binding FirstName}"/>
+
+                <!-- Last Name -->
+                <TextBlock Text="Last Name"/>
+                <TextBox Style="{StaticResource ModernTextBox}"
+                         Text="{Binding LastName}"/>
+
+                <!-- Course -->
+                <TextBlock Text="Course"/>
+                <TextBox Style="{StaticResource ModernTextBox}"
+                         Text="{Binding Course}"/>
+
+                <!-- Buttons -->
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Center"
+                            Margin="0 20 0 0">
+
+                    <Button Content="Save Attendance"
+                            Width="120"
+                            Style="{StaticResource PurpleButton}"
+                            Background="#8E24AA"
+                            Command="{Binding SaveCommand}"/>
+
+                    <Button Content="Back"
+                            Width="100"
+                            Style="{StaticResource PurpleButton}"
+                            Background="#6A1B9A"
+                            Command="{Binding BackCommand}"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
